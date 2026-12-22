@@ -1,0 +1,5 @@
+PDF/
+
+# Arquivos compilados
+bin/
+*.class
